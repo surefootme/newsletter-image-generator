@@ -1,0 +1,18 @@
+{
+  "name": "newsletter-image-generator",
+  "version": "1.0.0",
+  "description": "Local marketplace for the Surefoot newsletter hero generator.",
+  "owner": {
+    "name": "Surefoot",
+    "email": "surefoot-team@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "newsletter-hero",
+      "description": "Generate 16:9 hero images for a newsletter. Style guide and Gemini API key are read at runtime from the active Claude project's Instructions (typically a shared team project).",
+      "source": "./plugins/newsletter-hero",
+      "version": "1.0.0",
+      "category": "marketing"
+    }
+  ]
+}

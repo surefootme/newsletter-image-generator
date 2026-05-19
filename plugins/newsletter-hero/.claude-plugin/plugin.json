@@ -1,0 +1,16 @@
+{
+  "name": "newsletter-hero",
+  "version": "1.0.0",
+  "description": "Generate 16:9 hero images for a newsletter via Gemini 2.5 Flash Image. Style guide and API key are supplied at runtime from the active Claude project's Instructions (typically a shared team project).",
+  "author": {
+    "name": "Surefoot",
+    "email": "surefoot-team@users.noreply.github.com"
+  },
+  "keywords": ["newsletter", "image", "hero", "gemini"],
+  "mcpServers": {
+    "newsletter_hero": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/server.js"]
+    }
+  }
+}

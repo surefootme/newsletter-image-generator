@@ -1,0 +1,9 @@
+# Mac
+.DS_Store
+
+# Secrets (the API key now lives in Cowork project instructions, not in any file)
+.env
+**/.env
+
+# Temp / handoff files (not for the public repo)
+PROJECT-DUMP.md
